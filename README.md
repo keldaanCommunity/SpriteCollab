@@ -1,6 +1,6 @@
 # RushFrame / HitFrame / ReturnFrame corrections: visual check
 
-195 values in 158 variants, 80 distinct motions. Each preview plays the South row at half the game speed: current tags on the left, corrected tags on the right. The yellow square is the tile in front of the attacker; it flashes when `HitFrame` starts. The label under each side shows the frame index and the tag on that frame.
+195 values in 158 variants, 80 distinct motions. Each preview steps through the South row one frame at a time (0.6 s per frame; the in-game duration of each frame, in ticks, is written under it): current tags on the left, corrected tags on the right. The yellow square is the tile in front of the attacker; it lights up on the `HitFrame`. The label under each side also shows the tag on that frame.
 
 - [ ] **Oshawott** (0501) · Attack: Hit 6 → **4**
   <details><summary>Preview</summary>
