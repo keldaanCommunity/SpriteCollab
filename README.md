@@ -1,976 +1,674 @@
 # RushFrame / HitFrame / ReturnFrame corrections: visual check
 
-162 animations in 158 variants. Each strip is the South row. Above each frame: frame index (duration in ticks) and the **current** tags in red. Below: the **corrected** tags in green.
+195 values in 158 variants, 80 distinct motions. Each preview plays the South row at half the game speed: current tags on the left, corrected tags on the right. The yellow square is the tile in front of the attacker; it flashes when `HitFrame` starts. The label under each side shows the frame index and the tag on that frame.
 
-## Oshawott `0501`: Attack
+- [ ] **Oshawott** (0501) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0501`, `0501/0000/0001`
 
-![0501 Attack](img/0501-Attack.png)
+  <img src="img/0501-Attack.gif" alt="Oshawott Attack">
 
-## Oshawott Shiny `0501/0000/0001`: Attack
+  </details>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+- [ ] **Samurott** (0503) · Strike: Rush 3 → **2**
+  <details><summary>Preview</summary>
 
-![0501/0000/0001 Attack](img/0501-0000-0001-Attack.png)
+  **Strike** · Rush 3 / Hit 4 / Return 7 → **Rush 2 / Hit 4 / Return 7** · variants: `0503`, `0503/0000/0001`
 
-## Samurott `0503`: Strike
+  <img src="img/0503-Strike.gif" alt="Samurott Strike">
 
-Rush 3 / Hit 4 / Return 7 &rarr; **Rush 2 / Hit 4 / Return 7**
+  **Strike** · Rush 3 / Hit 4 / Return 7 → **Rush 2 / Hit 4 / Return 7** · variants: `0503/0001`, `0503/0001/0001`
 
-![0503 Strike](img/0503-Strike.png)
+  <img src="img/0503-0001-Strike.gif" alt="Samurott Strike">
 
-## Samurott Shiny `0503/0000/0001`: Strike
+  </details>
 
-Rush 3 / Hit 4 / Return 7 &rarr; **Rush 2 / Hit 4 / Return 7**
+- [ ] **Unfezant** (0521) · Attack: Hit 0 → **4**
+  <details><summary>Preview</summary>
 
-![0503/0000/0001 Strike](img/0503-0000-0001-Strike.png)
+  **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0521`, `0521/0000/0000/0002`, `0521/0000/0001`, `0521/0000/0001/0002`
 
-## Samurott Hisui `0503/0001`: Strike
+  <img src="img/0521-Attack.gif" alt="Unfezant Attack">
 
-Rush 3 / Hit 4 / Return 7 &rarr; **Rush 2 / Hit 4 / Return 7**
+  </details>
 
-![0503/0001 Strike](img/0503-0001-Strike.png)
+- [ ] **Gigalith** (0526) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Samurott Hisui Shiny `0503/0001/0001`: Strike
+  **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0526`
 
-Rush 3 / Hit 4 / Return 7 &rarr; **Rush 2 / Hit 4 / Return 7**
+  <img src="img/0526-Attack.gif" alt="Gigalith Attack">
 
-![0503/0001/0001 Strike](img/0503-0001-0001-Strike.png)
+  </details>
 
-## Unfezant `0521`: Attack
+- [ ] **Timburr** (0532) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0532`, `0532/0000/0001`
 
-![0521 Attack](img/0521-Attack.png)
+  <img src="img/0532-Attack.gif" alt="Timburr Attack">
 
-## Unfezant Female `0521/0000/0000/0002`: Attack
+  </details>
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+- [ ] **Whirlipede** (0544) · Attack: Hit 2 → **6**
+  <details><summary>Preview</summary>
 
-![0521/0000/0000/0002 Attack](img/0521-0000-0000-0002-Attack.png)
+  **Attack** · Rush 1 / Hit 2 / Return 9 → **Rush 1 / Hit 6 / Return 9** · variants: `0544`, `0544/0000/0001`
 
-## Unfezant Shiny `0521/0000/0001`: Attack
+  <img src="img/0544-Attack.gif" alt="Whirlipede Attack">
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  </details>
 
-![0521/0000/0001 Attack](img/0521-0000-0001-Attack.png)
+- [ ] **Cottonee** (0546) · Strike: Rush 8 → **5**, Return 13 → **11**
+  <details><summary>Preview</summary>
 
-## Unfezant Shiny Female `0521/0000/0001/0002`: Attack
+  **Strike** · Rush 8 / Hit 10 / Return 13 → **Rush 5 / Hit 10 / Return 11** · variants: `0546`, `0546/0000/0001`
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  <img src="img/0546-Strike.gif" alt="Cottonee Strike">
 
-![0521/0000/0001/0002 Attack](img/0521-0000-0001-0002-Attack.png)
+  </details>
 
-## Gigalith `0526`: Attack
+- [ ] **Lilligant** (0549) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-Rush 1 / Hit 6 / Return 7 &rarr; **Rush 1 / Hit 4 / Return 7**
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0549/0001`, `0549/0001/0001`
 
-![0526 Attack](img/0526-Attack.png)
+  <img src="img/0549-0001-Attack.gif" alt="Lilligant Attack">
 
-## Timburr `0532`: Attack
+  </details>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+- [ ] **Scraggy** (0559) · Attack: Rush 2 → **1**, Hit 6 → **3**, Return 8 → **6**
+  <details><summary>Preview</summary>
 
-![0532 Attack](img/0532-Attack.png)
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 1 / Hit 3 / Return 6** · variants: `0559`, `0559/0000/0001`
 
-## Timburr Shiny `0532/0000/0001`: Attack
+  <img src="img/0559-Attack.gif" alt="Scraggy Attack">
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+  </details>
 
-![0532/0000/0001 Attack](img/0532-0000-0001-Attack.png)
+- [ ] **Archen** (0566) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Whirlipede `0544`: Attack
+  **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0566`
 
-Rush 1 / Hit 2 / Return 9 &rarr; **Rush 1 / Hit 6 / Return 9**
+  <img src="img/0566-Attack.gif" alt="Archen Attack">
 
-![0544 Attack](img/0544-Attack.png)
+  </details>
 
-## Whirlipede Shiny `0544/0000/0001`: Attack
+- [ ] **Trubbish** (0568) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-Rush 1 / Hit 2 / Return 9 &rarr; **Rush 1 / Hit 6 / Return 9**
+  **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0568`, `0568/0000/0001`
 
-![0544/0000/0001 Attack](img/0544-0000-0001-Attack.png)
+  <img src="img/0568-Attack.gif" alt="Trubbish Attack">
 
-## Cottonee `0546`: Strike
+  </details>
 
-Rush 8 / Hit 10 / Return 13 &rarr; **Rush 5 / Hit 10 / Return 11**
+- [ ] **Sawsbuck** (0586) · Jab: Hit 4 → **3**
+  <details><summary>Preview</summary>
 
-![0546 Strike](img/0546-Strike.png)
+  **Jab** · Rush 2 / Hit 4 / Return 6 → **Rush 2 / Hit 3 / Return 6** · variants: `0586`, `0586/0000/0001`, `0586/0001`, `0586/0001/0001`
 
-## Cottonee Shiny `0546/0000/0001`: Strike
+  <img src="img/0586-Jab.gif" alt="Sawsbuck Jab">
 
-Rush 8 / Hit 10 / Return 13 &rarr; **Rush 5 / Hit 10 / Return 11**
+  **Jab** · Rush 2 / Hit 4 / Return 6 → **Rush 2 / Hit 3 / Return 6** · variants: `0586/0002`, `0586/0002/0001`, `0586/0003`, `0586/0003/0001`
 
-![0546/0000/0001 Strike](img/0546-0000-0001-Strike.png)
+  <img src="img/0586-0002-Jab.gif" alt="Sawsbuck Jab">
 
-## Lilligant Hisui `0549/0001`: Attack
+  </details>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+- [ ] **Ferroseed** (0597) · Attack: Rush 2 → **0**
+  <details><summary>Preview</summary>
 
-![0549/0001 Attack](img/0549-0001-Attack.png)
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 0 / Hit 6 / Return 8** · variants: `0597`, `0597/0000/0001`
 
-## Lilligant Hisui Shiny `0549/0001/0001`: Attack
+  <img src="img/0597-Attack.gif" alt="Ferroseed Attack">
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+  </details>
 
-![0549/0001/0001 Attack](img/0549-0001-0001-Attack.png)
+- [ ] **Ferrothorn** (0598) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Scraggy `0559`: Attack
+  **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0598`
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 1 / Hit 3 / Return 6**
+  <img src="img/0598-Attack.gif" alt="Ferrothorn Attack">
 
-![0559 Attack](img/0559-Attack.png)
+  </details>
 
-## Scraggy Shiny `0559/0000/0001`: Attack
+- [ ] **Klink** (0599) · Attack: Rush 3 → **2**, Return 11 → **7**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 1 / Hit 3 / Return 6**
+  **Attack** · Rush 3 / Hit 5 / Return 11 → **Rush 2 / Hit 5 / Return 7** · variants: `0599/0001`
 
-![0559/0000/0001 Attack](img/0559-0000-0001-Attack.png)
+  <img src="img/0599-0001-Attack.gif" alt="Klink Attack">
 
-## Archen `0566`: Attack
+  </details>
 
-Rush 1 / Hit 6 / Return 7 &rarr; **Rush 1 / Hit 4 / Return 7**
+- [ ] **Klang** (0600) · Attack: Rush 5 → **2**, Hit 7 → **5**, Return 13 → **8**
+  <details><summary>Preview</summary>
 
-![0566 Attack](img/0566-Attack.png)
+  **Attack** · Rush 5 / Hit 7 / Return 13 → **Rush 2 / Hit 5 / Return 8** · variants: `0600/0001`
 
-## Trubbish `0568`: Attack
+  <img src="img/0600-0001-Attack.gif" alt="Klang Attack">
 
-Hit 6 / Return 8 &rarr; **Hit 4 / Return 8**
+  </details>
 
-![0568 Attack](img/0568-Attack.png)
+- [ ] **Klinklang** (0601) · Attack: Rush 5 → **2**, Hit 7 → **5**, Return 13 → **8**
+  <details><summary>Preview</summary>
 
-## Trubbish Shiny `0568/0000/0001`: Attack
+  **Attack** · Rush 5 / Hit 7 / Return 13 → **Rush 2 / Hit 5 / Return 8** · variants: `0601/0001`
 
-Hit 6 / Return 8 &rarr; **Hit 4 / Return 8**
+  <img src="img/0601-0001-Attack.gif" alt="Klinklang Attack">
 
-![0568/0000/0001 Attack](img/0568-0000-0001-Attack.png)
+  </details>
 
-## Sawsbuck `0586`: Jab
+- [ ] **Tynamo** (0602) · Attack: Rush 3 → **2**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+  **Attack** · Rush 3 / Hit 5 / Return 7 → **Rush 2 / Hit 5 / Return 7** · variants: `0602`, `0602/0000/0001`
 
-![0586 Jab](img/0586-Jab.png)
+  <img src="img/0602-Attack.gif" alt="Tynamo Attack">
 
-## Sawsbuck Shiny `0586/0000/0001`: Jab
+  </details>
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+- [ ] **Elgyem** (0605) · Shoot: Hit 0 → **6**
+  <details><summary>Preview</summary>
 
-![0586/0000/0001 Jab](img/0586-0000-0001-Jab.png)
+  **Shoot** · Hit 0 / Return 8 → **Hit 6 / Return 8** · variants: `0605`, `0605/0000/0001`
 
-## Sawsbuck Summer `0586/0001`: Jab
+  <img src="img/0605-Shoot.gif" alt="Elgyem Shoot">
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+  </details>
 
-![0586/0001 Jab](img/0586-0001-Jab.png)
+- [ ] **Lampent** (0608) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Sawsbuck Summer Shiny `0586/0001/0001`: Jab
+  **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0608`
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+  <img src="img/0608-Attack.gif" alt="Lampent Attack">
 
-![0586/0001/0001 Jab](img/0586-0001-0001-Jab.png)
+  </details>
 
-## Sawsbuck Autumn `0586/0002`: Jab
+- [ ] **Accelgor** (0617) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0617`, `0617/0000/0001`
 
-![0586/0002 Jab](img/0586-0002-Jab.png)
+  <img src="img/0617-Attack.gif" alt="Accelgor Attack">
 
-## Sawsbuck Autumn Shiny `0586/0002/0001`: Jab
+  </details>
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+- [ ] **Mienfoo** (0619) · Attack: Hit 3 → **6**
+  <details><summary>Preview</summary>
 
-![0586/0002/0001 Jab](img/0586-0002-0001-Jab.png)
+  **Attack** · Rush 2 / Hit 3 / Return 8 → **Rush 2 / Hit 6 / Return 8** · variants: `0619`, `0619/0000/0001`
 
-## Sawsbuck Winter `0586/0003`: Jab
+  <img src="img/0619-Attack.gif" alt="Mienfoo Attack">
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+  </details>
 
-![0586/0003 Jab](img/0586-0003-Jab.png)
+- [ ] **Braviary** (0628) · Attack: Hit 0 → **4**
+  <details><summary>Preview</summary>
 
-## Sawsbuck Winter Shiny `0586/0003/0001`: Jab
+  **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0628`, `0628/0000/0001`
 
-Rush 2 / Hit 4 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 6**
+  <img src="img/0628-Attack.gif" alt="Braviary Attack">
 
-![0586/0003/0001 Jab](img/0586-0003-0001-Jab.png)
+  </details>
 
-## Ferroseed `0597`: Attack
+- [ ] **Reshiram** (0643) · Attack: Hit 4 → **7**; Attack: Rush 3 → **5**, Hit 4 → **7**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 0 / Hit 6 / Return 8**
+  **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 3 / Hit 7 / Return 11** · variants: `0643`, `0643/0000/0001`
 
-![0597 Attack](img/0597-Attack.png)
+  <img src="img/0643-Attack.gif" alt="Reshiram Attack">
 
-## Ferroseed Shiny `0597/0000/0001`: Attack
+  **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 5 / Hit 7 / Return 11** · variants: `0643/0001`, `0643/0001/0001`
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 0 / Hit 6 / Return 8**
+  <img src="img/0643-0001-Attack.gif" alt="Reshiram Attack">
 
-![0597/0000/0001 Attack](img/0597-0000-0001-Attack.png)
+  </details>
 
-## Ferrothorn `0598`: Attack
+- [ ] **Zekrom** (0644) · Attack: Hit 4 → **7**
+  <details><summary>Preview</summary>
 
-Rush 1 / Hit 6 / Return 7 &rarr; **Rush 1 / Hit 4 / Return 7**
+  **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 3 / Hit 7 / Return 11** · variants: `0644`, `0644/0000/0001`
 
-![0598 Attack](img/0598-Attack.png)
+  <img src="img/0644-Attack.gif" alt="Zekrom Attack">
 
-## Klink Alternate `0599/0001`: Attack
+  </details>
 
-Rush 3 / Hit 5 / Return 11 &rarr; **Rush 2 / Hit 5 / Return 7**
+- [ ] **Kyurem** (0646) · Attack: Hit 9 → **7**; Attack: Hit 4 → **7**
+  <details><summary>Preview</summary>
 
-![0599/0001 Attack](img/0599-0001-Attack.png)
+  **Attack** · Rush 2 / Hit 9 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0646`
 
-## Klang Alternate `0600/0001`: Attack
+  <img src="img/0646-Attack.gif" alt="Kyurem Attack">
 
-Rush 5 / Hit 7 / Return 13 &rarr; **Rush 2 / Hit 5 / Return 8**
+  **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0646/0000/0001`
 
-![0600/0001 Attack](img/0600-0001-Attack.png)
+  <img src="img/0646-0000-0001-Attack.gif" alt="Kyurem Attack">
 
-## Klinklang Alternate `0601/0001`: Attack
+  **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0646/0001`, `0646/0001/0001`, `0646/0007`, `0646/0007/0001`
 
-Rush 5 / Hit 7 / Return 13 &rarr; **Rush 2 / Hit 5 / Return 8**
+  <img src="img/0646-0001-Attack.gif" alt="Kyurem Attack">
 
-![0601/0001 Attack](img/0601-0001-Attack.png)
+  **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 3 / Hit 7 / Return 11** · variants: `0646/0002`, `0646/0002/0001`
 
-## Tynamo `0602`: Attack
+  <img src="img/0646-0002-Attack.gif" alt="Kyurem Attack">
 
-Rush 3 / Hit 5 / Return 7 &rarr; **Rush 2 / Hit 5 / Return 7**
+  </details>
 
-![0602 Attack](img/0602-Attack.png)
+- [ ] **Chespin** (0650) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Tynamo Shiny `0602/0000/0001`: Attack
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0650`, `0650/0000/0001`
 
-Rush 3 / Hit 5 / Return 7 &rarr; **Rush 2 / Hit 5 / Return 7**
+  <img src="img/0650-Attack.gif" alt="Chespin Attack">
 
-![0602/0000/0001 Attack](img/0602-0000-0001-Attack.png)
+  </details>
 
-## Elgyem `0605`: Shoot
+- [ ] **Fennekin** (0653) · Attack: Return 8 → **6**
+  <details><summary>Preview</summary>
 
-Hit 0 / Return 8 &rarr; **Hit 6 / Return 8**
+  **Attack** · Rush 0 / Hit 4 / Return 8 → **Rush 0 / Hit 4 / Return 6** · variants: `0653`, `0653/0000/0001`
 
-![0605 Shoot](img/0605-Shoot.png)
+  <img src="img/0653-Attack.gif" alt="Fennekin Attack">
 
-## Elgyem Shiny `0605/0000/0001`: Shoot
+  </details>
 
-Hit 0 / Return 8 &rarr; **Hit 6 / Return 8**
+- [ ] **Frogadier** (0657) · Attack: Hit 7 → **5**
+  <details><summary>Preview</summary>
 
-![0605/0000/0001 Shoot](img/0605-0000-0001-Shoot.png)
+  **Attack** · Hit 7 / Return 8 → **Hit 5 / Return 8** · variants: `0657`, `0657/0000/0001`
 
-## Lampent `0608`: Attack
+  <img src="img/0657-Attack.gif" alt="Frogadier Attack">
 
-Rush 1 / Hit 6 / Return 7 &rarr; **Rush 1 / Hit 4 / Return 7**
+  </details>
 
-![0608 Attack](img/0608-Attack.png)
+- [ ] **Litleo** (0667) · Attack: Hit 2 → **5**
+  <details><summary>Preview</summary>
 
-## Accelgor `0617`: Attack
+  **Attack** · Rush 1 / Hit 2 / Return 8 → **Rush 1 / Hit 5 / Return 8** · variants: `0667`, `0667/0000/0001`
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+  <img src="img/0667-Attack.gif" alt="Litleo Attack">
 
-![0617 Attack](img/0617-Attack.png)
+  </details>
 
-## Accelgor Shiny `0617/0000/0001`: Attack
+- [ ] **Aegislash** (0681) · Attack: Rush 1 → **3**, Hit 2 → **4**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+  **Attack** · Rush 1 / Hit 2 / Return 7 → **Rush 3 / Hit 4 / Return 7** · variants: `0681/0001`, `0681/0001/0001`
 
-![0617/0000/0001 Attack](img/0617-0000-0001-Attack.png)
+  <img src="img/0681-0001-Attack.gif" alt="Aegislash Attack">
 
-## Mienfoo `0619`: Attack
+  </details>
 
-Rush 2 / Hit 3 / Return 8 &rarr; **Rush 2 / Hit 6 / Return 8**
+- [ ] **Helioptile** (0694) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-![0619 Attack](img/0619-Attack.png)
+  **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0694`, `0694/0000/0001`
 
-## Mienfoo Shiny `0619/0000/0001`: Attack
+  <img src="img/0694-Attack.gif" alt="Helioptile Attack">
 
-Rush 2 / Hit 3 / Return 8 &rarr; **Rush 2 / Hit 6 / Return 8**
+  </details>
 
-![0619/0000/0001 Attack](img/0619-0000-0001-Attack.png)
+- [ ] **Klefki** (0707) · Attack: Rush 4 → **7**
+  <details><summary>Preview</summary>
 
-## Braviary `0628`: Attack
+  **Attack** · Rush 4 / Hit 12 / Return 15 → **Rush 7 / Hit 12 / Return 15** · variants: `0707`, `0707/0000/0001`
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  <img src="img/0707-Attack.gif" alt="Klefki Attack">
 
-![0628 Attack](img/0628-Attack.png)
+  </details>
 
-## Braviary Shiny `0628/0000/0001`: Attack
+- [ ] **Gourgeist** (0711) · Attack: Rush 2 → **1**
+  <details><summary>Preview</summary>
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  **Attack** · Rush 2 / Hit 5 / Return 7 → **Rush 1 / Hit 5 / Return 7** · variants: `0711/0003`, `0711/0003/0001`
 
-![0628/0000/0001 Attack](img/0628-0000-0001-Attack.png)
+  <img src="img/0711-0003-Attack.gif" alt="Gourgeist Attack">
 
-## Reshiram `0643`: Attack
+  </details>
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 3 / Hit 7 / Return 11**
+- [ ] **Zygarde** (0718) · Attack: Hit 4 → **7**
+  <details><summary>Preview</summary>
 
-![0643 Attack](img/0643-Attack.png)
+  **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0718`, `0718/0000/0001`
 
-## Reshiram Shiny `0643/0000/0001`: Attack
+  <img src="img/0718-Attack.gif" alt="Zygarde Attack">
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 3 / Hit 7 / Return 11**
+  </details>
 
-![0643/0000/0001 Attack](img/0643-0000-0001-Attack.png)
+- [ ] **Volcanion** (0721) · Attack: Rush 6 → **4**, Hit 8 → **5**, Return 10 → **7**
+  <details><summary>Preview</summary>
 
-## Reshiram Skytemple `0643/0001`: Attack
+  **Attack** · Rush 6 / Hit 8 / Return 10 → **Rush 4 / Hit 5 / Return 7** · variants: `0721`, `0721/0000/0001`
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 5 / Hit 7 / Return 11**
+  <img src="img/0721-Attack.gif" alt="Volcanion Attack">
 
-![0643/0001 Attack](img/0643-0001-Attack.png)
+  </details>
 
-## Reshiram Skytemple Shiny `0643/0001/0001`: Attack
+- [ ] **Decidueye** (0724) · Attack: Hit 0 → **4**; Strike: Hit 0 → **4**
+  <details><summary>Preview</summary>
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 5 / Hit 7 / Return 11**
+  **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0724`, `0724/0000/0001`
 
-![0643/0001/0001 Attack](img/0643-0001-0001-Attack.png)
+  <img src="img/0724-Attack.gif" alt="Decidueye Attack">
 
-## Zekrom `0644`: Attack
+  **Strike** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0724`, `0724/0000/0001`
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 3 / Hit 7 / Return 11**
+  <img src="img/0724-Strike.gif" alt="Decidueye Strike">
 
-![0644 Attack](img/0644-Attack.png)
+  **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0724/0001`, `0724/0001/0001`
 
-## Zekrom Shiny `0644/0000/0001`: Attack
+  <img src="img/0724-0001-Attack.gif" alt="Decidueye Attack">
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 3 / Hit 7 / Return 11**
+  </details>
 
-![0644/0000/0001 Attack](img/0644-0000-0001-Attack.png)
+- [ ] **Pikipek** (0731) · Attack: Hit 4 → **2**, Return 9 → **5**
+  <details><summary>Preview</summary>
 
-## Kyurem `0646`: Attack
+  **Attack** · Hit 4 / Return 9 → **Hit 2 / Return 5** · variants: `0731`, `0731/0000/0001`
 
-Rush 2 / Hit 9 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+  <img src="img/0731-Attack.gif" alt="Pikipek Attack">
 
-![0646 Attack](img/0646-Attack.png)
+  </details>
 
-## Kyurem Shiny `0646/0000/0001`: Attack
+- [ ] **Crabrawler** (0739) · Shoot: Hit 0 → **5**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+  **Shoot** · Hit 0 / Return 7 → **Hit 5 / Return 7** · variants: `0739`, `0739/0000/0001`
 
-![0646/0000/0001 Attack](img/0646-0000-0001-Attack.png)
+  <img src="img/0739-Shoot.gif" alt="Crabrawler Shoot">
 
-## Kyurem Black `0646/0001`: Attack
+  </details>
 
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+- [ ] **Oricorio** (0741) · Shoot: Hit 0 → **8**
+  <details><summary>Preview</summary>
 
-![0646/0001 Attack](img/0646-0001-Attack.png)
+  **Shoot** · Hit 0 / Return 10 → **Hit 8 / Return 10** · variants: `0741/0002`, `0741/0002/0001`
 
-## Kyurem Black Shiny `0646/0001/0001`: Attack
+  <img src="img/0741-0002-Shoot.gif" alt="Oricorio Shoot">
 
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+  </details>
 
-![0646/0001/0001 Attack](img/0646-0001-0001-Attack.png)
+- [ ] **Cutiefly** (0742) · Attack: Hit 6 → **3**, Return 12 → **6**
+  <details><summary>Preview</summary>
 
-## Kyurem White `0646/0002`: Attack
+  **Attack** · Rush 1 / Hit 6 / Return 12 → **Rush 1 / Hit 3 / Return 6** · variants: `0742`, `0742/0000/0001`
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 3 / Hit 7 / Return 11**
+  <img src="img/0742-Attack.gif" alt="Cutiefly Attack">
 
-![0646/0002 Attack](img/0646-0002-Attack.png)
+  </details>
 
-## Kyurem White Shiny `0646/0002/0001`: Attack
+- [ ] **Rockruff** (0744) · Attack: Hit 2 → **5**
+  <details><summary>Preview</summary>
 
-Rush 3 / Hit 4 / Return 11 &rarr; **Rush 3 / Hit 7 / Return 11**
+  **Attack** · Rush 1 / Hit 2 / Return 8 → **Rush 1 / Hit 5 / Return 8** · variants: `0744`, `0744/0000/0001`
 
-![0646/0002/0001 Attack](img/0646-0002-0001-Attack.png)
+  <img src="img/0744-Attack.gif" alt="Rockruff Attack">
 
-## Kyurem Black_Skytemple `0646/0007`: Attack
+  </details>
 
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+- [ ] **Lycanroc** (0745) · Shoot: Hit 1 → **6**
+  <details><summary>Preview</summary>
 
-![0646/0007 Attack](img/0646-0007-Attack.png)
+  **Shoot** · Hit 1 / Return 7 → **Hit 6 / Return 7** · variants: `0745/0001`, `0745/0001/0001`
 
-## Kyurem Black_Skytemple Shiny `0646/0007/0001`: Attack
+  <img src="img/0745-0001-Shoot.gif" alt="Lycanroc Shoot">
 
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+  </details>
 
-![0646/0007/0001 Attack](img/0646-0007-0001-Attack.png)
+- [ ] **Fomantis** (0753) · Attack: Rush 2 → **0**, Hit 3 → **1**, Return 8 → **4**
+  <details><summary>Preview</summary>
 
-## Chespin `0650`: Attack
+  **Attack** · Rush 2 / Hit 3 / Return 8 → **Rush 0 / Hit 1 / Return 4** · variants: `0753`, `0753/0000/0001`
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+  <img src="img/0753-Attack.gif" alt="Fomantis Attack">
 
-![0650 Attack](img/0650-Attack.png)
+  </details>
 
-## Chespin Shiny `0650/0000/0001`: Attack
+- [ ] **Steenee** (0762) · Attack: Rush 3 → **0**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
+  **Attack** · Rush 3 / Hit 5 / Return 7 → **Rush 0 / Hit 5 / Return 7** · variants: `0762`, `0762/0000/0001`
 
-![0650/0000/0001 Attack](img/0650-0000-0001-Attack.png)
+  <img src="img/0762-Attack.gif" alt="Steenee Attack">
 
-## Fennekin `0653`: Attack
+  </details>
 
-Rush 0 / Hit 4 / Return 8 &rarr; **Rush 0 / Hit 4 / Return 6**
+- [ ] **Minior** (0774) · Attack: Rush 4 → **7**; Attack: Rush 4 → **11**
+  <details><summary>Preview</summary>
 
-![0653 Attack](img/0653-Attack.png)
+  **Attack** · Rush 4 / Hit 12 / Return 15 → **Rush 7 / Hit 12 / Return 15** · variants: `0774`
 
-## Fennekin Shiny `0653/0000/0001`: Attack
+  <img src="img/0774-Attack.gif" alt="Minior Attack">
 
-Rush 0 / Hit 4 / Return 8 &rarr; **Rush 0 / Hit 4 / Return 6**
+  **Attack** · Rush 4 / Hit 12 / Return 15 → **Rush 11 / Hit 12 / Return 15** · variants: `0774/0000/0001`, `0774/0001`, `0774/0002`, `0774/0003`, `0774/0004`, `0774/0005`, `0774/0006`, `0774/0007`
 
-![0653/0000/0001 Attack](img/0653-0000-0001-Attack.png)
+  <img src="img/0774-0001-Attack.gif" alt="Minior Attack">
 
-## Frogadier `0657`: Attack
+  </details>
 
-Hit 7 / Return 8 &rarr; **Hit 5 / Return 8**
+- [ ] **Togedemaru** (0777) · Attack: Rush 3 → **0**, Return 10 → **8**
+  <details><summary>Preview</summary>
 
-![0657 Attack](img/0657-Attack.png)
+  **Attack** · Rush 3 / Hit 5 / Return 10 → **Rush 0 / Hit 5 / Return 8** · variants: `0777`, `0777/0000/0001`
 
-## Frogadier Shiny `0657/0000/0001`: Attack
+  <img src="img/0777-Attack.gif" alt="Togedemaru Attack">
 
-Hit 7 / Return 8 &rarr; **Hit 5 / Return 8**
+  </details>
 
-![0657/0000/0001 Attack](img/0657-0000-0001-Attack.png)
+- [ ] **Kartana** (0798) · Shoot: Hit 0 → **3**
+  <details><summary>Preview</summary>
 
-## Litleo `0667`: Attack
+  **Shoot** · Hit 0 / Return 5 → **Hit 3 / Return 5** · variants: `0798`, `0798/0000/0001`
 
-Rush 1 / Hit 2 / Return 8 &rarr; **Rush 1 / Hit 5 / Return 8**
+  <img src="img/0798-Shoot.gif" alt="Kartana Shoot">
 
-![0667 Attack](img/0667-Attack.png)
+  </details>
 
-## Litleo Shiny `0667/0000/0001`: Attack
+- [ ] **Guzzlord** (0799) · Attack: Hit 4 → **2**
+  <details><summary>Preview</summary>
 
-Rush 1 / Hit 2 / Return 8 &rarr; **Rush 1 / Hit 5 / Return 8**
+  **Attack** · Rush 1 / Hit 4 / Return 6 → **Rush 1 / Hit 2 / Return 6** · variants: `0799`, `0799/0000/0001`
 
-![0667/0000/0001 Attack](img/0667-0000-0001-Attack.png)
+  <img src="img/0799-Attack.gif" alt="Guzzlord Attack">
 
-## Aegislash Blade `0681/0001`: Attack
+  </details>
 
-Rush 1 / Hit 2 / Return 7 &rarr; **Rush 3 / Hit 4 / Return 7**
+- [ ] **Necrozma** (0800) · Attack: Hit 4 → **7**
+  <details><summary>Preview</summary>
 
-![0681/0001 Attack](img/0681-0001-Attack.png)
+  **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0800/0003`, `0800/0003/0001`
 
-## Aegislash Blade Shiny `0681/0001/0001`: Attack
+  <img src="img/0800-0003-Attack.gif" alt="Necrozma Attack">
 
-Rush 1 / Hit 2 / Return 7 &rarr; **Rush 3 / Hit 4 / Return 7**
+  </details>
 
-![0681/0001/0001 Attack](img/0681-0001-0001-Attack.png)
+- [ ] **Marshadow** (0802) · Strike: Rush 2 → **1**
+  <details><summary>Preview</summary>
 
-## Helioptile `0694`: Attack
+  **Strike** · Rush 2 / Hit 3 / Return 7 → **Rush 1 / Hit 3 / Return 7** · variants: `0802/0000/0001`, `0802/0001`
 
-Hit 6 / Return 8 &rarr; **Hit 4 / Return 8**
+  <img src="img/0802-0001-Strike.gif" alt="Marshadow Strike">
 
-![0694 Attack](img/0694-Attack.png)
+  </details>
 
-## Helioptile Shiny `0694/0000/0001`: Attack
+- [ ] **Poipole** (0803) · Attack: Rush 1 → **3**
+  <details><summary>Preview</summary>
 
-Hit 6 / Return 8 &rarr; **Hit 4 / Return 8**
+  **Attack** · Rush 1 / Hit 9 / Return 12 → **Rush 3 / Hit 9 / Return 12** · variants: `0803`, `0803/0000/0001`
 
-![0694/0000/0001 Attack](img/0694-0000-0001-Attack.png)
+  <img src="img/0803-Attack.gif" alt="Poipole Attack">
 
-## Klefki `0707`: Attack
+  </details>
 
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 7 / Hit 12 / Return 15**
+- [ ] **Melmetal** (0809) · Punch: Hit 9 → **6**
+  <details><summary>Preview</summary>
 
-![0707 Attack](img/0707-Attack.png)
+  **Punch** · Hit 9 / Return 9 → **Hit 6 / Return 9** · variants: `0809`, `0809/0000/0001`
 
-## Klefki Shiny `0707/0000/0001`: Attack
+  <img src="img/0809-Punch.gif" alt="Melmetal Punch">
 
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 7 / Hit 12 / Return 15**
+  </details>
 
-![0707/0000/0001 Attack](img/0707-0000-0001-Attack.png)
+- [ ] **Scorbunny** (0813) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Gourgeist Super `0711/0003`: Attack
+  **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0813`, `0813/0000/0001`
 
-Rush 2 / Hit 5 / Return 7 &rarr; **Rush 1 / Hit 5 / Return 7**
+  <img src="img/0813-Attack.gif" alt="Scorbunny Attack">
 
-![0711/0003 Attack](img/0711-0003-Attack.png)
+  </details>
 
-## Gourgeist Super Shiny `0711/0003/0001`: Attack
+- [ ] **Raboot** (0814) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-Rush 2 / Hit 5 / Return 7 &rarr; **Rush 1 / Hit 5 / Return 7**
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0814`, `0814/0000/0001`
 
-![0711/0003/0001 Attack](img/0711-0003-0001-Attack.png)
+  <img src="img/0814-Attack.gif" alt="Raboot Attack">
 
-## Zygarde `0718`: Attack
+  </details>
 
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+- [ ] **Corvisquire** (0822) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-![0718 Attack](img/0718-Attack.png)
+  **Attack** · Hit 6 / Return 7 → **Hit 4 / Return 7** · variants: `0822`, `0822/0000/0001`
 
-## Zygarde Shiny `0718/0000/0001`: Attack
+  <img src="img/0822-Attack.gif" alt="Corvisquire Attack">
 
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
+  </details>
 
-![0718/0000/0001 Attack](img/0718-0000-0001-Attack.png)
+- [ ] **Yamper** (0835) · Attack: Hit 2 → **5**
+  <details><summary>Preview</summary>
 
-## Volcanion `0721`: Attack
+  **Attack** · Rush 1 / Hit 2 / Return 8 → **Rush 1 / Hit 5 / Return 8** · variants: `0835`, `0835/0000/0001`
 
-Rush 6 / Hit 8 / Return 10 &rarr; **Rush 4 / Hit 5 / Return 7**
+  <img src="img/0835-Attack.gif" alt="Yamper Attack">
 
-![0721 Attack](img/0721-Attack.png)
+  </details>
 
-## Volcanion Shiny `0721/0000/0001`: Attack
+- [ ] **Barraskewda** (0847) · Attack: Rush 1 → **4**, Hit 2 → **6**
+  <details><summary>Preview</summary>
 
-Rush 6 / Hit 8 / Return 10 &rarr; **Rush 4 / Hit 5 / Return 7**
+  **Attack** · Rush 1 / Hit 2 / Return 9 → **Rush 4 / Hit 6 / Return 9** · variants: `0847`, `0847/0000/0001`
 
-![0721/0000/0001 Attack](img/0721-0000-0001-Attack.png)
+  <img src="img/0847-Attack.gif" alt="Barraskewda Attack">
 
-## Decidueye `0724`: Attack
+  </details>
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+- [ ] **Milcery** (0868) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-![0724 Attack](img/0724-Attack.png)
+  **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0868`
 
-## Decidueye `0724`: Strike
+  <img src="img/0868-Attack.gif" alt="Milcery Attack">
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  </details>
 
-![0724 Strike](img/0724-Strike.png)
+- [ ] **Duraludon** (0884) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Decidueye Shiny `0724/0000/0001`: Attack
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0884`, `0884/0000/0001`
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  <img src="img/0884-Attack.gif" alt="Duraludon Attack">
 
-![0724/0000/0001 Attack](img/0724-0000-0001-Attack.png)
+  </details>
 
-## Decidueye Shiny `0724/0000/0001`: Strike
+- [ ] **Urshifu** (0892) · Attack: Hit 5 → **1**, Return 8 → **4**
+  <details><summary>Preview</summary>
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  **Attack** · Hit 5 / Return 8 → **Hit 1 / Return 4** · variants: `0892/0001`, `0892/0001/0001`
 
-![0724/0000/0001 Strike](img/0724-0000-0001-Strike.png)
+  <img src="img/0892-0001-Attack.gif" alt="Urshifu Attack">
 
-## Decidueye Hisui `0724/0001`: Attack
+  </details>
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+- [ ] **Charcadet** (0935) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-![0724/0001 Attack](img/0724-0001-Attack.png)
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0935`, `0935/0000/0001`
 
-## Decidueye Hisui Shiny `0724/0001/0001`: Attack
+  <img src="img/0935-Attack.gif" alt="Charcadet Attack">
 
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
+  </details>
 
-![0724/0001/0001 Attack](img/0724-0001-0001-Attack.png)
+- [ ] **Rellor** (0953) · Attack: Hit 6 → **4**
+  <details><summary>Preview</summary>
 
-## Pikipek `0731`: Attack
+  **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0953`, `0953/0000/0001`
 
-Hit 4 / Return 9 &rarr; **Hit 2 / Return 5**
+  <img src="img/0953-Attack.gif" alt="Rellor Attack">
 
-![0731 Attack](img/0731-Attack.png)
+  </details>
 
-## Pikipek Shiny `0731/0000/0001`: Attack
+- [ ] **Palafin** (0964) · Attack: Rush 3 → **0**
+  <details><summary>Preview</summary>
 
-Hit 4 / Return 9 &rarr; **Hit 2 / Return 5**
+  **Attack** · Rush 3 / Hit 5 / Return 7 → **Rush 0 / Hit 5 / Return 7** · variants: `0964/0001`, `0964/0001/0001`
 
-![0731/0000/0001 Attack](img/0731-0000-0001-Attack.png)
+  <img src="img/0964-0001-Attack.gif" alt="Palafin Attack">
 
-## Crabrawler `0739`: Shoot
+  </details>
 
-Hit 0 / Return 7 &rarr; **Hit 5 / Return 7**
+- [ ] **Cetitan** (0975) · Attack: Hit 5 → **3**
+  <details><summary>Preview</summary>
 
-![0739 Shoot](img/0739-Shoot.png)
+  **Attack** · Hit 5 / Return 5 → **Hit 3 / Return 5** · variants: `0975`, `0975/0000/0001`
 
-## Crabrawler Shiny `0739/0000/0001`: Shoot
+  <img src="img/0975-Attack.gif" alt="Cetitan Attack">
 
-Hit 0 / Return 7 &rarr; **Hit 5 / Return 7**
+  </details>
 
-![0739/0000/0001 Shoot](img/0739-0000-0001-Shoot.png)
+- [ ] **Veluza** (0976) · Attack: Rush 3 → **1**
+  <details><summary>Preview</summary>
 
-## Oricorio Pa_U `0741/0002`: Shoot
+  **Attack** · Rush 3 / Hit 4 / Return 6 → **Rush 1 / Hit 4 / Return 6** · variants: `0976`, `0976/0000/0001`
 
-Hit 0 / Return 10 &rarr; **Hit 8 / Return 10**
+  <img src="img/0976-Attack.gif" alt="Veluza Attack">
 
-![0741/0002 Shoot](img/0741-0002-Shoot.png)
+  </details>
 
-## Oricorio Pa_U Shiny `0741/0002/0001`: Shoot
+- [ ] **Slither_Wing** (0988) · Attack: Return 12 → **10**
+  <details><summary>Preview</summary>
 
-Hit 0 / Return 10 &rarr; **Hit 8 / Return 10**
+  **Attack** · Hit 8 / Return 12 → **Hit 8 / Return 10** · variants: `0988`, `0988/0000/0001`
 
-![0741/0002/0001 Shoot](img/0741-0002-0001-Shoot.png)
+  <img src="img/0988-Attack.gif" alt="Slither_Wing Attack">
 
-## Cutiefly `0742`: Attack
+  </details>
 
-Rush 1 / Hit 6 / Return 12 &rarr; **Rush 1 / Hit 3 / Return 6**
+- [ ] **Roaring_Moon** (1005) · Attack: Return 6 → **8**; Shoot: Hit 4 → **7**
+  <details><summary>Preview</summary>
 
-![0742 Attack](img/0742-Attack.png)
+  **Attack** · Rush 2 / Hit 3 / Return 6 → **Rush 2 / Hit 3 / Return 8** · variants: `1005`, `1005/0000/0001`
 
-## Cutiefly Shiny `0742/0000/0001`: Attack
+  <img src="img/1005-Attack.gif" alt="Roaring_Moon Attack">
 
-Rush 1 / Hit 6 / Return 12 &rarr; **Rush 1 / Hit 3 / Return 6**
+  **Shoot** · Hit 4 / Return 8 → **Hit 7 / Return 8** · variants: `1005`, `1005/0000/0001`
 
-![0742/0000/0001 Attack](img/0742-0000-0001-Attack.png)
+  <img src="img/1005-Shoot.gif" alt="Roaring_Moon Shoot">
 
-## Rockruff `0744`: Attack
+  </details>
 
-Rush 1 / Hit 2 / Return 8 &rarr; **Rush 1 / Hit 5 / Return 8**
+- [ ] **Fezandipiti** (1016) · Attack: Hit 0 → **4**
+  <details><summary>Preview</summary>
 
-![0744 Attack](img/0744-Attack.png)
+  **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `1016`, `1016/0000/0001`
 
-## Rockruff Shiny `0744/0000/0001`: Attack
+  <img src="img/1016-Attack.gif" alt="Fezandipiti Attack">
 
-Rush 1 / Hit 2 / Return 8 &rarr; **Rush 1 / Hit 5 / Return 8**
+  </details>
 
-![0744/0000/0001 Attack](img/0744-0000-0001-Attack.png)
+- [ ] **Terapagos** (1024) · Attack: Hit 2 → **6**
+  <details><summary>Preview</summary>
 
-## Lycanroc Midnight `0745/0001`: Shoot
+  **Attack** · Rush 1 / Hit 2 / Return 9 → **Rush 1 / Hit 6 / Return 9** · variants: `1024/0001`
 
-Hit 1 / Return 7 &rarr; **Hit 6 / Return 7**
+  <img src="img/1024-0001-Attack.gif" alt="Terapagos Attack">
 
-![0745/0001 Shoot](img/0745-0001-Shoot.png)
-
-## Lycanroc Midnight Shiny `0745/0001/0001`: Shoot
-
-Hit 1 / Return 7 &rarr; **Hit 6 / Return 7**
-
-![0745/0001/0001 Shoot](img/0745-0001-0001-Shoot.png)
-
-## Fomantis `0753`: Attack
-
-Rush 2 / Hit 3 / Return 8 &rarr; **Rush 0 / Hit 1 / Return 4**
-
-![0753 Attack](img/0753-Attack.png)
-
-## Fomantis Shiny `0753/0000/0001`: Attack
-
-Rush 2 / Hit 3 / Return 8 &rarr; **Rush 0 / Hit 1 / Return 4**
-
-![0753/0000/0001 Attack](img/0753-0000-0001-Attack.png)
-
-## Steenee `0762`: Attack
-
-Rush 3 / Hit 5 / Return 7 &rarr; **Rush 0 / Hit 5 / Return 7**
-
-![0762 Attack](img/0762-Attack.png)
-
-## Steenee Shiny `0762/0000/0001`: Attack
-
-Rush 3 / Hit 5 / Return 7 &rarr; **Rush 0 / Hit 5 / Return 7**
-
-![0762/0000/0001 Attack](img/0762-0000-0001-Attack.png)
-
-## Minior `0774`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 7 / Hit 12 / Return 15**
-
-![0774 Attack](img/0774-Attack.png)
-
-## Minior Shiny `0774/0000/0001`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0000/0001 Attack](img/0774-0000-0001-Attack.png)
-
-## Minior Red `0774/0001`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0001 Attack](img/0774-0001-Attack.png)
-
-## Minior Orange `0774/0002`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0002 Attack](img/0774-0002-Attack.png)
-
-## Minior Yellow `0774/0003`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0003 Attack](img/0774-0003-Attack.png)
-
-## Minior Green `0774/0004`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0004 Attack](img/0774-0004-Attack.png)
-
-## Minior Blue `0774/0005`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0005 Attack](img/0774-0005-Attack.png)
-
-## Minior Indigo `0774/0006`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0006 Attack](img/0774-0006-Attack.png)
-
-## Minior Violet `0774/0007`: Attack
-
-Rush 4 / Hit 12 / Return 15 &rarr; **Rush 11 / Hit 12 / Return 15**
-
-![0774/0007 Attack](img/0774-0007-Attack.png)
-
-## Togedemaru `0777`: Attack
-
-Rush 3 / Hit 5 / Return 10 &rarr; **Rush 0 / Hit 5 / Return 8**
-
-![0777 Attack](img/0777-Attack.png)
-
-## Togedemaru Shiny `0777/0000/0001`: Attack
-
-Rush 3 / Hit 5 / Return 10 &rarr; **Rush 0 / Hit 5 / Return 8**
-
-![0777/0000/0001 Attack](img/0777-0000-0001-Attack.png)
-
-## Kartana `0798`: Shoot
-
-Hit 0 / Return 5 &rarr; **Hit 3 / Return 5**
-
-![0798 Shoot](img/0798-Shoot.png)
-
-## Kartana Shiny `0798/0000/0001`: Shoot
-
-Hit 0 / Return 5 &rarr; **Hit 3 / Return 5**
-
-![0798/0000/0001 Shoot](img/0798-0000-0001-Shoot.png)
-
-## Guzzlord `0799`: Attack
-
-Rush 1 / Hit 4 / Return 6 &rarr; **Rush 1 / Hit 2 / Return 6**
-
-![0799 Attack](img/0799-Attack.png)
-
-## Guzzlord Shiny `0799/0000/0001`: Attack
-
-Rush 1 / Hit 4 / Return 6 &rarr; **Rush 1 / Hit 2 / Return 6**
-
-![0799/0000/0001 Attack](img/0799-0000-0001-Attack.png)
-
-## Necrozma Ultra `0800/0003`: Attack
-
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
-
-![0800/0003 Attack](img/0800-0003-Attack.png)
-
-## Necrozma Ultra Shiny `0800/0003/0001`: Attack
-
-Rush 2 / Hit 4 / Return 11 &rarr; **Rush 2 / Hit 7 / Return 11**
-
-![0800/0003/0001 Attack](img/0800-0003-0001-Attack.png)
-
-## Marshadow Shiny `0802/0000/0001`: Strike
-
-Rush 2 / Hit 3 / Return 7 &rarr; **Rush 1 / Hit 3 / Return 7**
-
-![0802/0000/0001 Strike](img/0802-0000-0001-Strike.png)
-
-## Marshadow Alternate `0802/0001`: Strike
-
-Rush 2 / Hit 3 / Return 7 &rarr; **Rush 1 / Hit 3 / Return 7**
-
-![0802/0001 Strike](img/0802-0001-Strike.png)
-
-## Poipole `0803`: Attack
-
-Rush 1 / Hit 9 / Return 12 &rarr; **Rush 3 / Hit 9 / Return 12**
-
-![0803 Attack](img/0803-Attack.png)
-
-## Poipole Shiny `0803/0000/0001`: Attack
-
-Rush 1 / Hit 9 / Return 12 &rarr; **Rush 3 / Hit 9 / Return 12**
-
-![0803/0000/0001 Attack](img/0803-0000-0001-Attack.png)
-
-## Melmetal `0809`: Punch
-
-Hit 9 / Return 9 &rarr; **Hit 6 / Return 9**
-
-![0809 Punch](img/0809-Punch.png)
-
-## Melmetal Shiny `0809/0000/0001`: Punch
-
-Hit 9 / Return 9 &rarr; **Hit 6 / Return 9**
-
-![0809/0000/0001 Punch](img/0809-0000-0001-Punch.png)
-
-## Scorbunny `0813`: Attack
-
-Hit 6 / Return 8 &rarr; **Hit 4 / Return 8**
-
-![0813 Attack](img/0813-Attack.png)
-
-## Scorbunny Shiny `0813/0000/0001`: Attack
-
-Hit 6 / Return 8 &rarr; **Hit 4 / Return 8**
-
-![0813/0000/0001 Attack](img/0813-0000-0001-Attack.png)
-
-## Raboot `0814`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0814 Attack](img/0814-Attack.png)
-
-## Raboot Shiny `0814/0000/0001`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0814/0000/0001 Attack](img/0814-0000-0001-Attack.png)
-
-## Corvisquire `0822`: Attack
-
-Hit 6 / Return 7 &rarr; **Hit 4 / Return 7**
-
-![0822 Attack](img/0822-Attack.png)
-
-## Corvisquire Shiny `0822/0000/0001`: Attack
-
-Hit 6 / Return 7 &rarr; **Hit 4 / Return 7**
-
-![0822/0000/0001 Attack](img/0822-0000-0001-Attack.png)
-
-## Yamper `0835`: Attack
-
-Rush 1 / Hit 2 / Return 8 &rarr; **Rush 1 / Hit 5 / Return 8**
-
-![0835 Attack](img/0835-Attack.png)
-
-## Yamper Shiny `0835/0000/0001`: Attack
-
-Rush 1 / Hit 2 / Return 8 &rarr; **Rush 1 / Hit 5 / Return 8**
-
-![0835/0000/0001 Attack](img/0835-0000-0001-Attack.png)
-
-## Barraskewda `0847`: Attack
-
-Rush 1 / Hit 2 / Return 9 &rarr; **Rush 4 / Hit 6 / Return 9**
-
-![0847 Attack](img/0847-Attack.png)
-
-## Barraskewda Shiny `0847/0000/0001`: Attack
-
-Rush 1 / Hit 2 / Return 9 &rarr; **Rush 4 / Hit 6 / Return 9**
-
-![0847/0000/0001 Attack](img/0847-0000-0001-Attack.png)
-
-## Milcery `0868`: Attack
-
-Hit 6 / Return 8 &rarr; **Hit 4 / Return 8**
-
-![0868 Attack](img/0868-Attack.png)
-
-## Duraludon `0884`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0884 Attack](img/0884-Attack.png)
-
-## Duraludon Shiny `0884/0000/0001`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0884/0000/0001 Attack](img/0884-0000-0001-Attack.png)
-
-## Urshifu Rapid_Strike `0892/0001`: Attack
-
-Hit 5 / Return 8 &rarr; **Hit 1 / Return 4**
-
-![0892/0001 Attack](img/0892-0001-Attack.png)
-
-## Urshifu Rapid_Strike Shiny `0892/0001/0001`: Attack
-
-Hit 5 / Return 8 &rarr; **Hit 1 / Return 4**
-
-![0892/0001/0001 Attack](img/0892-0001-0001-Attack.png)
-
-## Charcadet `0935`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0935 Attack](img/0935-Attack.png)
-
-## Charcadet Shiny `0935/0000/0001`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0935/0000/0001 Attack](img/0935-0000-0001-Attack.png)
-
-## Rellor `0953`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0953 Attack](img/0953-Attack.png)
-
-## Rellor Shiny `0953/0000/0001`: Attack
-
-Rush 2 / Hit 6 / Return 8 &rarr; **Rush 2 / Hit 4 / Return 8**
-
-![0953/0000/0001 Attack](img/0953-0000-0001-Attack.png)
-
-## Palafin Hero `0964/0001`: Attack
-
-Rush 3 / Hit 5 / Return 7 &rarr; **Rush 0 / Hit 5 / Return 7**
-
-![0964/0001 Attack](img/0964-0001-Attack.png)
-
-## Palafin Hero Shiny `0964/0001/0001`: Attack
-
-Rush 3 / Hit 5 / Return 7 &rarr; **Rush 0 / Hit 5 / Return 7**
-
-![0964/0001/0001 Attack](img/0964-0001-0001-Attack.png)
-
-## Cetitan `0975`: Attack
-
-Hit 5 / Return 5 &rarr; **Hit 3 / Return 5**
-
-![0975 Attack](img/0975-Attack.png)
-
-## Cetitan Shiny `0975/0000/0001`: Attack
-
-Hit 5 / Return 5 &rarr; **Hit 3 / Return 5**
-
-![0975/0000/0001 Attack](img/0975-0000-0001-Attack.png)
-
-## Veluza `0976`: Attack
-
-Rush 3 / Hit 4 / Return 6 &rarr; **Rush 1 / Hit 4 / Return 6**
-
-![0976 Attack](img/0976-Attack.png)
-
-## Veluza Shiny `0976/0000/0001`: Attack
-
-Rush 3 / Hit 4 / Return 6 &rarr; **Rush 1 / Hit 4 / Return 6**
-
-![0976/0000/0001 Attack](img/0976-0000-0001-Attack.png)
-
-## Slither_Wing `0988`: Attack
-
-Hit 8 / Return 12 &rarr; **Hit 8 / Return 10**
-
-![0988 Attack](img/0988-Attack.png)
-
-## Slither_Wing Shiny `0988/0000/0001`: Attack
-
-Hit 8 / Return 12 &rarr; **Hit 8 / Return 10**
-
-![0988/0000/0001 Attack](img/0988-0000-0001-Attack.png)
-
-## Roaring_Moon `1005`: Attack
-
-Rush 2 / Hit 3 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 8**
-
-![1005 Attack](img/1005-Attack.png)
-
-## Roaring_Moon `1005`: Shoot
-
-Hit 4 / Return 8 &rarr; **Hit 7 / Return 8**
-
-![1005 Shoot](img/1005-Shoot.png)
-
-## Roaring_Moon Shiny `1005/0000/0001`: Attack
-
-Rush 2 / Hit 3 / Return 6 &rarr; **Rush 2 / Hit 3 / Return 8**
-
-![1005/0000/0001 Attack](img/1005-0000-0001-Attack.png)
-
-## Roaring_Moon Shiny `1005/0000/0001`: Shoot
-
-Hit 4 / Return 8 &rarr; **Hit 7 / Return 8**
-
-![1005/0000/0001 Shoot](img/1005-0000-0001-Shoot.png)
-
-## Fezandipiti `1016`: Attack
-
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
-
-![1016 Attack](img/1016-Attack.png)
-
-## Fezandipiti Shiny `1016/0000/0001`: Attack
-
-Hit 0 / Return 7 &rarr; **Hit 4 / Return 7**
-
-![1016/0000/0001 Attack](img/1016-0000-0001-Attack.png)
-
-## Terapagos Terastal `1024/0001`: Attack
-
-Rush 1 / Hit 2 / Return 9 &rarr; **Rush 1 / Hit 6 / Return 9**
-
-![1024/0001 Attack](img/1024-0001-Attack.png)
+  </details>
 
