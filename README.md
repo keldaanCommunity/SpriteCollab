@@ -1,13 +1,11 @@
 # RushFrame / HitFrame / ReturnFrame corrections: visual check
 
-195 values in 158 variants, 80 distinct motions. Each entry has two previews of the South row. **Animation** (top): steps through the frames (0.6 s each), current tags on the left, corrected tags on the right; the yellow square is the tile in front of the attacker and lights up on the `HitFrame`. **Timeline** (bottom): every frame with its in-game duration, the body's forward motion (the rule is based on where it is *furthest back* and where its *max is reached*), then the current tags (red) and the corrected ones (green). Filled badges and highlighted columns are the changes.
+195 values in 158 variants, 80 distinct motions. Each preview is a timeline of the South row: every frame with its in-game duration, the body's forward motion with the points the rule is based on (*furthest back*, *max reached*, or the *wind-up* frame for Shoot), then the current tags (red) and the corrected ones (green). Filled badges and highlighted columns are the changes.
 
 - [ ] **Oshawott** (0501) · Attack: Hit 6 → **4**
   <details><summary>Preview</summary>
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0501`, `0501/0000/0001`
-
-  <img src="img/0501-Attack.gif" alt="Oshawott Attack">
 
   <img src="img/0501-Attack-timeline.png" alt="Oshawott Attack timeline">
 
@@ -18,13 +16,9 @@
 
   **Strike** · Rush 3 / Hit 4 / Return 7 → **Rush 2 / Hit 4 / Return 7** · variants: `0503`, `0503/0000/0001`
 
-  <img src="img/0503-Strike.gif" alt="Samurott Strike">
-
   <img src="img/0503-Strike-timeline.png" alt="Samurott Strike timeline">
 
   **Strike** · Rush 3 / Hit 4 / Return 7 → **Rush 2 / Hit 4 / Return 7** · variants: `0503/0001`, `0503/0001/0001`
-
-  <img src="img/0503-0001-Strike.gif" alt="Samurott Strike">
 
   <img src="img/0503-0001-Strike-timeline.png" alt="Samurott Strike timeline">
 
@@ -35,8 +29,6 @@
 
   **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0521`, `0521/0000/0000/0002`, `0521/0000/0001`, `0521/0000/0001/0002`
 
-  <img src="img/0521-Attack.gif" alt="Unfezant Attack">
-
   <img src="img/0521-Attack-timeline.png" alt="Unfezant Attack timeline">
 
   </details>
@@ -45,8 +37,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0526`
-
-  <img src="img/0526-Attack.gif" alt="Gigalith Attack">
 
   <img src="img/0526-Attack-timeline.png" alt="Gigalith Attack timeline">
 
@@ -57,8 +47,6 @@
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0532`, `0532/0000/0001`
 
-  <img src="img/0532-Attack.gif" alt="Timburr Attack">
-
   <img src="img/0532-Attack-timeline.png" alt="Timburr Attack timeline">
 
   </details>
@@ -67,8 +55,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 2 / Return 9 → **Rush 1 / Hit 6 / Return 9** · variants: `0544`, `0544/0000/0001`
-
-  <img src="img/0544-Attack.gif" alt="Whirlipede Attack">
 
   <img src="img/0544-Attack-timeline.png" alt="Whirlipede Attack timeline">
 
@@ -79,8 +65,6 @@
 
   **Strike** · Rush 8 / Hit 10 / Return 13 → **Rush 5 / Hit 10 / Return 11** · variants: `0546`, `0546/0000/0001`
 
-  <img src="img/0546-Strike.gif" alt="Cottonee Strike">
-
   <img src="img/0546-Strike-timeline.png" alt="Cottonee Strike timeline">
 
   </details>
@@ -89,8 +73,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0549/0001`, `0549/0001/0001`
-
-  <img src="img/0549-0001-Attack.gif" alt="Lilligant Attack">
 
   <img src="img/0549-0001-Attack-timeline.png" alt="Lilligant Attack timeline">
 
@@ -101,8 +83,6 @@
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 1 / Hit 3 / Return 6** · variants: `0559`, `0559/0000/0001`
 
-  <img src="img/0559-Attack.gif" alt="Scraggy Attack">
-
   <img src="img/0559-Attack-timeline.png" alt="Scraggy Attack timeline">
 
   </details>
@@ -111,8 +91,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0566`
-
-  <img src="img/0566-Attack.gif" alt="Archen Attack">
 
   <img src="img/0566-Attack-timeline.png" alt="Archen Attack timeline">
 
@@ -123,8 +101,6 @@
 
   **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0568`, `0568/0000/0001`
 
-  <img src="img/0568-Attack.gif" alt="Trubbish Attack">
-
   <img src="img/0568-Attack-timeline.png" alt="Trubbish Attack timeline">
 
   </details>
@@ -134,13 +110,9 @@
 
   **Jab** · Rush 2 / Hit 4 / Return 6 → **Rush 2 / Hit 3 / Return 6** · variants: `0586`, `0586/0000/0001`, `0586/0001`, `0586/0001/0001`
 
-  <img src="img/0586-Jab.gif" alt="Sawsbuck Jab">
-
   <img src="img/0586-Jab-timeline.png" alt="Sawsbuck Jab timeline">
 
   **Jab** · Rush 2 / Hit 4 / Return 6 → **Rush 2 / Hit 3 / Return 6** · variants: `0586/0002`, `0586/0002/0001`, `0586/0003`, `0586/0003/0001`
-
-  <img src="img/0586-0002-Jab.gif" alt="Sawsbuck Jab">
 
   <img src="img/0586-0002-Jab-timeline.png" alt="Sawsbuck Jab timeline">
 
@@ -151,8 +123,6 @@
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 0 / Hit 6 / Return 8** · variants: `0597`, `0597/0000/0001`
 
-  <img src="img/0597-Attack.gif" alt="Ferroseed Attack">
-
   <img src="img/0597-Attack-timeline.png" alt="Ferroseed Attack timeline">
 
   </details>
@@ -161,8 +131,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0598`
-
-  <img src="img/0598-Attack.gif" alt="Ferrothorn Attack">
 
   <img src="img/0598-Attack-timeline.png" alt="Ferrothorn Attack timeline">
 
@@ -173,8 +141,6 @@
 
   **Attack** · Rush 3 / Hit 5 / Return 11 → **Rush 2 / Hit 5 / Return 7** · variants: `0599/0001`
 
-  <img src="img/0599-0001-Attack.gif" alt="Klink Attack">
-
   <img src="img/0599-0001-Attack-timeline.png" alt="Klink Attack timeline">
 
   </details>
@@ -183,8 +149,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 5 / Hit 7 / Return 13 → **Rush 2 / Hit 5 / Return 8** · variants: `0600/0001`
-
-  <img src="img/0600-0001-Attack.gif" alt="Klang Attack">
 
   <img src="img/0600-0001-Attack-timeline.png" alt="Klang Attack timeline">
 
@@ -195,8 +159,6 @@
 
   **Attack** · Rush 5 / Hit 7 / Return 13 → **Rush 2 / Hit 5 / Return 8** · variants: `0601/0001`
 
-  <img src="img/0601-0001-Attack.gif" alt="Klinklang Attack">
-
   <img src="img/0601-0001-Attack-timeline.png" alt="Klinklang Attack timeline">
 
   </details>
@@ -205,8 +167,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 3 / Hit 5 / Return 7 → **Rush 2 / Hit 5 / Return 7** · variants: `0602`, `0602/0000/0001`
-
-  <img src="img/0602-Attack.gif" alt="Tynamo Attack">
 
   <img src="img/0602-Attack-timeline.png" alt="Tynamo Attack timeline">
 
@@ -217,8 +177,6 @@
 
   **Shoot** · Hit 0 / Return 8 → **Hit 6 / Return 8** · variants: `0605`, `0605/0000/0001`
 
-  <img src="img/0605-Shoot.gif" alt="Elgyem Shoot">
-
   <img src="img/0605-Shoot-timeline.png" alt="Elgyem Shoot timeline">
 
   </details>
@@ -227,8 +185,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 6 / Return 7 → **Rush 1 / Hit 4 / Return 7** · variants: `0608`
-
-  <img src="img/0608-Attack.gif" alt="Lampent Attack">
 
   <img src="img/0608-Attack-timeline.png" alt="Lampent Attack timeline">
 
@@ -239,8 +195,6 @@
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0617`, `0617/0000/0001`
 
-  <img src="img/0617-Attack.gif" alt="Accelgor Attack">
-
   <img src="img/0617-Attack-timeline.png" alt="Accelgor Attack timeline">
 
   </details>
@@ -249,8 +203,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 2 / Hit 3 / Return 8 → **Rush 2 / Hit 6 / Return 8** · variants: `0619`, `0619/0000/0001`
-
-  <img src="img/0619-Attack.gif" alt="Mienfoo Attack">
 
   <img src="img/0619-Attack-timeline.png" alt="Mienfoo Attack timeline">
 
@@ -261,8 +213,6 @@
 
   **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0628`, `0628/0000/0001`
 
-  <img src="img/0628-Attack.gif" alt="Braviary Attack">
-
   <img src="img/0628-Attack-timeline.png" alt="Braviary Attack timeline">
 
   </details>
@@ -272,13 +222,9 @@
 
   **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 3 / Hit 7 / Return 11** · variants: `0643`, `0643/0000/0001`
 
-  <img src="img/0643-Attack.gif" alt="Reshiram Attack">
-
   <img src="img/0643-Attack-timeline.png" alt="Reshiram Attack timeline">
 
   **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 5 / Hit 7 / Return 11** · variants: `0643/0001`, `0643/0001/0001`
-
-  <img src="img/0643-0001-Attack.gif" alt="Reshiram Attack">
 
   <img src="img/0643-0001-Attack-timeline.png" alt="Reshiram Attack timeline">
 
@@ -289,8 +235,6 @@
 
   **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 3 / Hit 7 / Return 11** · variants: `0644`, `0644/0000/0001`
 
-  <img src="img/0644-Attack.gif" alt="Zekrom Attack">
-
   <img src="img/0644-Attack-timeline.png" alt="Zekrom Attack timeline">
 
   </details>
@@ -300,25 +244,17 @@
 
   **Attack** · Rush 2 / Hit 9 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0646`
 
-  <img src="img/0646-Attack.gif" alt="Kyurem Attack">
-
   <img src="img/0646-Attack-timeline.png" alt="Kyurem Attack timeline">
 
   **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0646/0000/0001`
-
-  <img src="img/0646-0000-0001-Attack.gif" alt="Kyurem Attack">
 
   <img src="img/0646-0000-0001-Attack-timeline.png" alt="Kyurem Attack timeline">
 
   **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0646/0001`, `0646/0001/0001`, `0646/0007`, `0646/0007/0001`
 
-  <img src="img/0646-0001-Attack.gif" alt="Kyurem Attack">
-
   <img src="img/0646-0001-Attack-timeline.png" alt="Kyurem Attack timeline">
 
   **Attack** · Rush 3 / Hit 4 / Return 11 → **Rush 3 / Hit 7 / Return 11** · variants: `0646/0002`, `0646/0002/0001`
-
-  <img src="img/0646-0002-Attack.gif" alt="Kyurem Attack">
 
   <img src="img/0646-0002-Attack-timeline.png" alt="Kyurem Attack timeline">
 
@@ -329,8 +265,6 @@
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0650`, `0650/0000/0001`
 
-  <img src="img/0650-Attack.gif" alt="Chespin Attack">
-
   <img src="img/0650-Attack-timeline.png" alt="Chespin Attack timeline">
 
   </details>
@@ -339,8 +273,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 0 / Hit 4 / Return 8 → **Rush 0 / Hit 4 / Return 6** · variants: `0653`, `0653/0000/0001`
-
-  <img src="img/0653-Attack.gif" alt="Fennekin Attack">
 
   <img src="img/0653-Attack-timeline.png" alt="Fennekin Attack timeline">
 
@@ -351,8 +283,6 @@
 
   **Attack** · Hit 7 / Return 8 → **Hit 5 / Return 8** · variants: `0657`, `0657/0000/0001`
 
-  <img src="img/0657-Attack.gif" alt="Frogadier Attack">
-
   <img src="img/0657-Attack-timeline.png" alt="Frogadier Attack timeline">
 
   </details>
@@ -361,8 +291,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 2 / Return 8 → **Rush 1 / Hit 5 / Return 8** · variants: `0667`, `0667/0000/0001`
-
-  <img src="img/0667-Attack.gif" alt="Litleo Attack">
 
   <img src="img/0667-Attack-timeline.png" alt="Litleo Attack timeline">
 
@@ -373,8 +301,6 @@
 
   **Attack** · Rush 1 / Hit 2 / Return 7 → **Rush 3 / Hit 4 / Return 7** · variants: `0681/0001`, `0681/0001/0001`
 
-  <img src="img/0681-0001-Attack.gif" alt="Aegislash Attack">
-
   <img src="img/0681-0001-Attack-timeline.png" alt="Aegislash Attack timeline">
 
   </details>
@@ -383,8 +309,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0694`, `0694/0000/0001`
-
-  <img src="img/0694-Attack.gif" alt="Helioptile Attack">
 
   <img src="img/0694-Attack-timeline.png" alt="Helioptile Attack timeline">
 
@@ -395,8 +319,6 @@
 
   **Attack** · Rush 4 / Hit 12 / Return 15 → **Rush 7 / Hit 12 / Return 15** · variants: `0707`, `0707/0000/0001`
 
-  <img src="img/0707-Attack.gif" alt="Klefki Attack">
-
   <img src="img/0707-Attack-timeline.png" alt="Klefki Attack timeline">
 
   </details>
@@ -405,8 +327,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 2 / Hit 5 / Return 7 → **Rush 1 / Hit 5 / Return 7** · variants: `0711/0003`, `0711/0003/0001`
-
-  <img src="img/0711-0003-Attack.gif" alt="Gourgeist Attack">
 
   <img src="img/0711-0003-Attack-timeline.png" alt="Gourgeist Attack timeline">
 
@@ -417,8 +337,6 @@
 
   **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0718`, `0718/0000/0001`
 
-  <img src="img/0718-Attack.gif" alt="Zygarde Attack">
-
   <img src="img/0718-Attack-timeline.png" alt="Zygarde Attack timeline">
 
   </details>
@@ -427,8 +345,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 6 / Hit 8 / Return 10 → **Rush 4 / Hit 5 / Return 7** · variants: `0721`, `0721/0000/0001`
-
-  <img src="img/0721-Attack.gif" alt="Volcanion Attack">
 
   <img src="img/0721-Attack-timeline.png" alt="Volcanion Attack timeline">
 
@@ -439,19 +355,13 @@
 
   **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0724`, `0724/0000/0001`
 
-  <img src="img/0724-Attack.gif" alt="Decidueye Attack">
-
   <img src="img/0724-Attack-timeline.png" alt="Decidueye Attack timeline">
 
   **Strike** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0724`, `0724/0000/0001`
 
-  <img src="img/0724-Strike.gif" alt="Decidueye Strike">
-
   <img src="img/0724-Strike-timeline.png" alt="Decidueye Strike timeline">
 
   **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `0724/0001`, `0724/0001/0001`
-
-  <img src="img/0724-0001-Attack.gif" alt="Decidueye Attack">
 
   <img src="img/0724-0001-Attack-timeline.png" alt="Decidueye Attack timeline">
 
@@ -462,8 +372,6 @@
 
   **Attack** · Hit 4 / Return 9 → **Hit 2 / Return 5** · variants: `0731`, `0731/0000/0001`
 
-  <img src="img/0731-Attack.gif" alt="Pikipek Attack">
-
   <img src="img/0731-Attack-timeline.png" alt="Pikipek Attack timeline">
 
   </details>
@@ -472,8 +380,6 @@
   <details><summary>Preview</summary>
 
   **Shoot** · Hit 0 / Return 7 → **Hit 5 / Return 7** · variants: `0739`, `0739/0000/0001`
-
-  <img src="img/0739-Shoot.gif" alt="Crabrawler Shoot">
 
   <img src="img/0739-Shoot-timeline.png" alt="Crabrawler Shoot timeline">
 
@@ -484,8 +390,6 @@
 
   **Shoot** · Hit 0 / Return 10 → **Hit 8 / Return 10** · variants: `0741/0002`, `0741/0002/0001`
 
-  <img src="img/0741-0002-Shoot.gif" alt="Oricorio Shoot">
-
   <img src="img/0741-0002-Shoot-timeline.png" alt="Oricorio Shoot timeline">
 
   </details>
@@ -494,8 +398,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 6 / Return 12 → **Rush 1 / Hit 3 / Return 6** · variants: `0742`, `0742/0000/0001`
-
-  <img src="img/0742-Attack.gif" alt="Cutiefly Attack">
 
   <img src="img/0742-Attack-timeline.png" alt="Cutiefly Attack timeline">
 
@@ -506,8 +408,6 @@
 
   **Attack** · Rush 1 / Hit 2 / Return 8 → **Rush 1 / Hit 5 / Return 8** · variants: `0744`, `0744/0000/0001`
 
-  <img src="img/0744-Attack.gif" alt="Rockruff Attack">
-
   <img src="img/0744-Attack-timeline.png" alt="Rockruff Attack timeline">
 
   </details>
@@ -516,8 +416,6 @@
   <details><summary>Preview</summary>
 
   **Shoot** · Hit 1 / Return 7 → **Hit 6 / Return 7** · variants: `0745/0001`, `0745/0001/0001`
-
-  <img src="img/0745-0001-Shoot.gif" alt="Lycanroc Shoot">
 
   <img src="img/0745-0001-Shoot-timeline.png" alt="Lycanroc Shoot timeline">
 
@@ -528,8 +426,6 @@
 
   **Attack** · Rush 2 / Hit 3 / Return 8 → **Rush 0 / Hit 1 / Return 4** · variants: `0753`, `0753/0000/0001`
 
-  <img src="img/0753-Attack.gif" alt="Fomantis Attack">
-
   <img src="img/0753-Attack-timeline.png" alt="Fomantis Attack timeline">
 
   </details>
@@ -538,8 +434,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 3 / Hit 5 / Return 7 → **Rush 0 / Hit 5 / Return 7** · variants: `0762`, `0762/0000/0001`
-
-  <img src="img/0762-Attack.gif" alt="Steenee Attack">
 
   <img src="img/0762-Attack-timeline.png" alt="Steenee Attack timeline">
 
@@ -550,13 +444,9 @@
 
   **Attack** · Rush 4 / Hit 12 / Return 15 → **Rush 7 / Hit 12 / Return 15** · variants: `0774`
 
-  <img src="img/0774-Attack.gif" alt="Minior Attack">
-
   <img src="img/0774-Attack-timeline.png" alt="Minior Attack timeline">
 
   **Attack** · Rush 4 / Hit 12 / Return 15 → **Rush 11 / Hit 12 / Return 15** · variants: `0774/0000/0001`, `0774/0001`, `0774/0002`, `0774/0003`, `0774/0004`, `0774/0005`, `0774/0006`, `0774/0007`
-
-  <img src="img/0774-0001-Attack.gif" alt="Minior Attack">
 
   <img src="img/0774-0001-Attack-timeline.png" alt="Minior Attack timeline">
 
@@ -567,8 +457,6 @@
 
   **Attack** · Rush 3 / Hit 5 / Return 10 → **Rush 0 / Hit 5 / Return 8** · variants: `0777`, `0777/0000/0001`
 
-  <img src="img/0777-Attack.gif" alt="Togedemaru Attack">
-
   <img src="img/0777-Attack-timeline.png" alt="Togedemaru Attack timeline">
 
   </details>
@@ -577,8 +465,6 @@
   <details><summary>Preview</summary>
 
   **Shoot** · Hit 0 / Return 5 → **Hit 3 / Return 5** · variants: `0798`, `0798/0000/0001`
-
-  <img src="img/0798-Shoot.gif" alt="Kartana Shoot">
 
   <img src="img/0798-Shoot-timeline.png" alt="Kartana Shoot timeline">
 
@@ -589,8 +475,6 @@
 
   **Attack** · Rush 1 / Hit 4 / Return 6 → **Rush 1 / Hit 2 / Return 6** · variants: `0799`, `0799/0000/0001`
 
-  <img src="img/0799-Attack.gif" alt="Guzzlord Attack">
-
   <img src="img/0799-Attack-timeline.png" alt="Guzzlord Attack timeline">
 
   </details>
@@ -599,8 +483,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 2 / Hit 4 / Return 11 → **Rush 2 / Hit 7 / Return 11** · variants: `0800/0003`, `0800/0003/0001`
-
-  <img src="img/0800-0003-Attack.gif" alt="Necrozma Attack">
 
   <img src="img/0800-0003-Attack-timeline.png" alt="Necrozma Attack timeline">
 
@@ -611,8 +493,6 @@
 
   **Strike** · Rush 2 / Hit 3 / Return 7 → **Rush 1 / Hit 3 / Return 7** · variants: `0802/0000/0001`, `0802/0001`
 
-  <img src="img/0802-0001-Strike.gif" alt="Marshadow Strike">
-
   <img src="img/0802-0001-Strike-timeline.png" alt="Marshadow Strike timeline">
 
   </details>
@@ -621,8 +501,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 9 / Return 12 → **Rush 3 / Hit 9 / Return 12** · variants: `0803`, `0803/0000/0001`
-
-  <img src="img/0803-Attack.gif" alt="Poipole Attack">
 
   <img src="img/0803-Attack-timeline.png" alt="Poipole Attack timeline">
 
@@ -633,8 +511,6 @@
 
   **Punch** · Hit 9 / Return 9 → **Hit 6 / Return 9** · variants: `0809`, `0809/0000/0001`
 
-  <img src="img/0809-Punch.gif" alt="Melmetal Punch">
-
   <img src="img/0809-Punch-timeline.png" alt="Melmetal Punch timeline">
 
   </details>
@@ -643,8 +519,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0813`, `0813/0000/0001`
-
-  <img src="img/0813-Attack.gif" alt="Scorbunny Attack">
 
   <img src="img/0813-Attack-timeline.png" alt="Scorbunny Attack timeline">
 
@@ -655,8 +529,6 @@
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0814`, `0814/0000/0001`
 
-  <img src="img/0814-Attack.gif" alt="Raboot Attack">
-
   <img src="img/0814-Attack-timeline.png" alt="Raboot Attack timeline">
 
   </details>
@@ -665,8 +537,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Hit 6 / Return 7 → **Hit 4 / Return 7** · variants: `0822`, `0822/0000/0001`
-
-  <img src="img/0822-Attack.gif" alt="Corvisquire Attack">
 
   <img src="img/0822-Attack-timeline.png" alt="Corvisquire Attack timeline">
 
@@ -677,8 +547,6 @@
 
   **Attack** · Rush 1 / Hit 2 / Return 8 → **Rush 1 / Hit 5 / Return 8** · variants: `0835`, `0835/0000/0001`
 
-  <img src="img/0835-Attack.gif" alt="Yamper Attack">
-
   <img src="img/0835-Attack-timeline.png" alt="Yamper Attack timeline">
 
   </details>
@@ -687,8 +555,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 2 / Return 9 → **Rush 4 / Hit 6 / Return 9** · variants: `0847`, `0847/0000/0001`
-
-  <img src="img/0847-Attack.gif" alt="Barraskewda Attack">
 
   <img src="img/0847-Attack-timeline.png" alt="Barraskewda Attack timeline">
 
@@ -699,8 +565,6 @@
 
   **Attack** · Hit 6 / Return 8 → **Hit 4 / Return 8** · variants: `0868`
 
-  <img src="img/0868-Attack.gif" alt="Milcery Attack">
-
   <img src="img/0868-Attack-timeline.png" alt="Milcery Attack timeline">
 
   </details>
@@ -709,8 +573,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0884`, `0884/0000/0001`
-
-  <img src="img/0884-Attack.gif" alt="Duraludon Attack">
 
   <img src="img/0884-Attack-timeline.png" alt="Duraludon Attack timeline">
 
@@ -721,8 +583,6 @@
 
   **Attack** · Hit 5 / Return 8 → **Hit 1 / Return 4** · variants: `0892/0001`, `0892/0001/0001`
 
-  <img src="img/0892-0001-Attack.gif" alt="Urshifu Attack">
-
   <img src="img/0892-0001-Attack-timeline.png" alt="Urshifu Attack timeline">
 
   </details>
@@ -731,8 +591,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0935`, `0935/0000/0001`
-
-  <img src="img/0935-Attack.gif" alt="Charcadet Attack">
 
   <img src="img/0935-Attack-timeline.png" alt="Charcadet Attack timeline">
 
@@ -743,8 +601,6 @@
 
   **Attack** · Rush 2 / Hit 6 / Return 8 → **Rush 2 / Hit 4 / Return 8** · variants: `0953`, `0953/0000/0001`
 
-  <img src="img/0953-Attack.gif" alt="Rellor Attack">
-
   <img src="img/0953-Attack-timeline.png" alt="Rellor Attack timeline">
 
   </details>
@@ -753,8 +609,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 3 / Hit 5 / Return 7 → **Rush 0 / Hit 5 / Return 7** · variants: `0964/0001`, `0964/0001/0001`
-
-  <img src="img/0964-0001-Attack.gif" alt="Palafin Attack">
 
   <img src="img/0964-0001-Attack-timeline.png" alt="Palafin Attack timeline">
 
@@ -765,8 +619,6 @@
 
   **Attack** · Hit 5 / Return 5 → **Hit 3 / Return 5** · variants: `0975`, `0975/0000/0001`
 
-  <img src="img/0975-Attack.gif" alt="Cetitan Attack">
-
   <img src="img/0975-Attack-timeline.png" alt="Cetitan Attack timeline">
 
   </details>
@@ -775,8 +627,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 3 / Hit 4 / Return 6 → **Rush 1 / Hit 4 / Return 6** · variants: `0976`, `0976/0000/0001`
-
-  <img src="img/0976-Attack.gif" alt="Veluza Attack">
 
   <img src="img/0976-Attack-timeline.png" alt="Veluza Attack timeline">
 
@@ -787,8 +637,6 @@
 
   **Attack** · Hit 8 / Return 12 → **Hit 8 / Return 10** · variants: `0988`, `0988/0000/0001`
 
-  <img src="img/0988-Attack.gif" alt="Slither_Wing Attack">
-
   <img src="img/0988-Attack-timeline.png" alt="Slither_Wing Attack timeline">
 
   </details>
@@ -798,13 +646,9 @@
 
   **Attack** · Rush 2 / Hit 3 / Return 6 → **Rush 2 / Hit 3 / Return 8** · variants: `1005`, `1005/0000/0001`
 
-  <img src="img/1005-Attack.gif" alt="Roaring_Moon Attack">
-
   <img src="img/1005-Attack-timeline.png" alt="Roaring_Moon Attack timeline">
 
   **Shoot** · Hit 4 / Return 8 → **Hit 7 / Return 8** · variants: `1005`, `1005/0000/0001`
-
-  <img src="img/1005-Shoot.gif" alt="Roaring_Moon Shoot">
 
   <img src="img/1005-Shoot-timeline.png" alt="Roaring_Moon Shoot timeline">
 
@@ -815,8 +659,6 @@
 
   **Attack** · Hit 0 / Return 7 → **Hit 4 / Return 7** · variants: `1016`, `1016/0000/0001`
 
-  <img src="img/1016-Attack.gif" alt="Fezandipiti Attack">
-
   <img src="img/1016-Attack-timeline.png" alt="Fezandipiti Attack timeline">
 
   </details>
@@ -825,8 +667,6 @@
   <details><summary>Preview</summary>
 
   **Attack** · Rush 1 / Hit 2 / Return 9 → **Rush 1 / Hit 6 / Return 9** · variants: `1024/0001`
-
-  <img src="img/1024-0001-Attack.gif" alt="Terapagos Attack">
 
   <img src="img/1024-0001-Attack-timeline.png" alt="Terapagos Attack timeline">
 
